@@ -5,11 +5,14 @@ import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營
 import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營裝備工廠.冒險者.介面實作.ArcherTrainingCamp
 import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營裝備工廠.裝備工廠.介面實做.ArcherEquipFactory
 import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營裝備工廠.裝備工廠.介面實做.WarriorEquipFactory
+import com.example.designpatternsexercicse.c03.AbstractFactory.練習3.介面.ProductAbstractFactory
+import com.example.designpatternsexercicse.c03.AbstractFactory.練習3.介面實作.ConcreteFactory1
 import org.junit.Assert
 import org.junit.Test
 
 
 class C03TestAbstractFactory {
+
     @Test
     fun equipFactoryTest() {
         println("==========抽像工廠模式測試==========")
@@ -45,5 +48,14 @@ class C03TestAbstractFactory {
         val campWarrior: TrainingCamp = WarriorTrainingCamp()
         val warrior = campWarrior.trainAdventure()
         warrior.display()
+    }
+
+    @Test
+    fun productAbstractFactoryTest() {
+        println("==========抽像工廠模式測試==========")
+
+        val concrete1: ProductAbstractFactory = ConcreteFactory1()
+        val productA1 = concrete1.createProductA()
+        println(productA1.name)
     }
 }
