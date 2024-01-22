@@ -1,10 +1,6 @@
 package com.example.designpatternsexercicse
 
-import com.example.designpatternsexercicse.c01.simpleFactory.ex戰鬥訓練營.EnumAdventurerType
-import com.example.designpatternsexercicse.c02.factory.ex戰鬥營.TrainingCampArcher
-import com.example.designpatternsexercicse.c02.factory.ex戰鬥營.TrainingCampPriest
-import com.example.designpatternsexercicse.c02.factory.ex戰鬥營.TrainingCampWarrior
-import com.example.designpatternsexercicse.c02.factory.ex戰鬥營.Adventurer
+import com.example.designpatternsexercicse.`1_creationalPatterns`.simpleFactory.ex戰鬥訓練營.EnumAdventurerType
 import org.junit.Assert
 import org.junit.Test
 

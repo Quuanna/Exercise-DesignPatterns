@@ -1,6 +1,5 @@
 package com.example.designpatternsexercicse
 
-import com.example.designpatternsexercicse.creationalPatterns.prototypeDemo.Resume
 import org.junit.Test
 
 /**

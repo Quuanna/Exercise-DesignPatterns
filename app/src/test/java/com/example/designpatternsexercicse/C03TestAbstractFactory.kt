@@ -1,10 +1,10 @@
 package com.example.designpatternsexercicse
 
 import com.example.designpatternsexercicse.c03.AbstractFactory.冒險者訓練營.WarriorTrainingCamp
-import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營裝備工廠.冒險者.介面.TrainingCamp
-import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營裝備工廠.冒險者.介面實作.ArcherTrainingCamp
-import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營裝備工廠.裝備工廠.介面實做.ArcherEquipFactory
-import com.example.designpatternsexercicse.c03.AbstractFactory.ex範例戰鬥營裝備工廠.裝備工廠.介面實做.WarriorEquipFactory
+import com.example.designpatternsexercicse.`1_creationalPatterns`.abstractFactory.ex範例戰鬥營裝備工廠.冒險者.介面.TrainingCamp
+import com.example.designpatternsexercicse.`1_creationalPatterns`.abstractFactory.ex範例戰鬥營裝備工廠.冒險者.介面實作.ArcherTrainingCamp
+import com.example.designpatternsexercicse.`1_creationalPatterns`.abstractFactory.ex範例戰鬥營裝備工廠.裝備工廠.介面實做.ArcherEquipFactory
+import com.example.designpatternsexercicse.`1_creationalPatterns`.abstractFactory.ex範例戰鬥營裝備工廠.裝備工廠.介面實做.WarriorEquipFactory
 import com.example.designpatternsexercicse.c03.AbstractFactory.練習3.介面.ProductAbstractFactory
 import com.example.designpatternsexercicse.c03.AbstractFactory.練習3.介面實作.ConcreteFactory1
 import org.junit.Assert
@@ -18,7 +18,8 @@ class C03TestAbstractFactory {
         println("==========抽像工廠模式測試==========")
 
         // 幫弓箭手產生裝備
-        val equipFactory = ArcherEquipFactory()
+        val equipFactory =
+            ArcherEquipFactory()
         val archerClothes = equipFactory.productArmor() // 衣服
         val archerWeapon = equipFactory.productWeapon() // 裝備
 
@@ -28,7 +29,8 @@ class C03TestAbstractFactory {
         Assert.assertEquals(10, archerWeapon.range)
 
         // 幫鬥士產生裝備
-        val equipFactory2 = WarriorEquipFactory()
+        val equipFactory2 =
+            WarriorEquipFactory()
         val warriorClothes = equipFactory2.productArmor() // 衣服
         val warriorWeapon = equipFactory2.productWeapon() // 裝備
 
@@ -40,7 +42,8 @@ class C03TestAbstractFactory {
         // ===================================================
 
         // 弓箭手訓練營
-        val camp: TrainingCamp = ArcherTrainingCamp() // 取得訓練
+        val camp: TrainingCamp =
+            ArcherTrainingCamp() // 取得訓練
         val archer = camp.trainAdventure() // 取得裝備
         archer.display() // 查看狀態
 

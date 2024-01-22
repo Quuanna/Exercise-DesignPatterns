@@ -1,8 +1,7 @@
 package com.example.designpatternsexercicse
 
-import com.example.designpatternsexercicse.c0.singleton.Singleton
-import com.example.designpatternsexercicse.c0.singleton.SingletonGreed
-import org.junit.Test
+import com.example.designpatternsexercicse.`1_creationalPatterns`.singleton.Singleton
+import com.example.designpatternsexercicse.`1_creationalPatterns`.singleton.SingletonGreed
 
 class C0TestSingleton(private val id: String?): Thread() {
     override fun run() {
