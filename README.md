@@ -1,4 +1,8 @@
-# DesignPatternsExercicse
+# DesignPatternsExercise
+
+## Singleton
+單例模式同時解決了兩個問題， 所以違反了單一職責原則：
+1. 
 
 ## SimpleFactory
 
